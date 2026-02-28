@@ -1,0 +1,67 @@
+app:
+  name: "AI Virtual Personal Trainer"
+  version: "2.0.0"
+  debug: true
+  host: "0.0.0.0"
+  port: 8501
+
+mediapipe:
+  min_detection_confidence: 0.7
+  min_tracking_confidence: 0.7
+  model_complexity: 2
+
+exercises:
+  bicep_curl:
+    min_angle: 30
+    max_angle: 160
+    target_angle: 90
+  squat:
+    min_angle: 70
+    max_angle: 170
+    target_angle: 120
+  pushup:
+    min_angle: 80
+    max_angle: 170
+    target_angle: 90
+  pullup:
+    min_angle: 30
+    max_angle: 180
+    target_angle: 90
+  lunges:
+    min_angle: 70
+    max_angle: 120
+    target_angle: 90
+
+perplexity_api:
+  base_url: "https://api.perplexity.ai"
+  model: "sonar-pro"
+  timeout: 30
+  max_tokens: 1000
+  temperature: 0.7
+
+calorie_calculation:
+  mets:
+    bicep_curl: 3.5
+    squat: 5.0
+    pushup: 4.0
+    pullup: 4.5
+    lunges: 4.0
+    plank: 3.0
+    jumping_jacks: 8.0
+    high_knees: 9.0
+  weight_multiplier: 0.0175
+
+workout_recommendation:
+  beginner_volume: 10
+  intermediate_volume: 15
+  advanced_volume: 20
+  rest_time:
+    beginner: 60
+    intermediate: 45
+    advanced: 30
+
+user:
+  default_age: 25
+  default_weight: 70
+  default_height: 170
+  default_goal: "general_fitness"

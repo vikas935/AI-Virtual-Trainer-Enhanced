@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Workout Plan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .plan-section {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .exercise-item {
+            background: white;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">🤖 AI Personal Trainer</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link active" href="/workout">Workout</a>
+                <a class="nav-link" href="/diet">Diet</a>
+                <a class="nav-link" href="/exercise">Exercise</a>
+                <a class="nav-link" href="/progress">Progress</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container mt-4">
+        <h1 class="mb-4">Your Personalized Workout Plan</h1>
+        
+        <div class="alert alert-success">
+            <h4><i class="fas fa-check-circle"></i> Workout Plan Generated Successfully!</h4>
+            <p class="mb-0">Based on your profile: {{ user_data.age }} years, {{ user_data.height }}cm, {{ user_data.weight }}kg, {{ user_data.fitness_level }} level</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">BMI</h5>
+                        <h2 class="text-primary">{{ bmi }}</h2>
+                        <p class="text-muted">{{ 'Healthy' if bmi >= 18.5 and bmi <= 24.9 else 'Needs attention' }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">BMR</h5>
+                        <h2 class="text-success">{{ bmr }} kcal</h2>
+                        <p class="text-muted">Daily calories at rest</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Goal</h5>
+                        <h2 class="text-warning">{{ user_data.goal|replace('_', ' ')|title }}</h2>
+                        <p class="text-muted">Primary objective</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Level</h5>
+                        <h2 class="text-danger">{{ user_data.fitness_level|title }}</h2>
+                        <p class="text-muted">Fitness level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="plan-section">
+            <h3 class="mb-3"><i class="fas fa-calendar-alt"></i> Weekly Schedule</h3>
+            <div class="workout-content">
+                {{ workout_plan|safe }}
+            </div>
+        </div>
+        
+        <div class="plan-section">
+            <h3 class="mb-3"><i class="fas fa-dumbbell"></i> Exercise Instructions</h3>
+            <div class="exercise-item">
+                <h5>Squats</h5>
+                <p><strong>Form:</strong> Feet shoulder-width, back straight, lower until thighs parallel to ground</p>
+                <p><strong>Sets:</strong> 3-4 | <strong>Reps:</strong> 8-12 | <strong>Rest:</strong> 60-90s</p>
+            </div>
+            <div class="exercise-item">
+                <h5>Push-ups</h5>
+                <p><strong>Form:</strong> Hands slightly wider than shoulders, body straight line, lower chest to floor</p>
+                <p><strong>Sets:</strong> 3-4 | <strong>Reps:</strong> 10-15 | <strong>Rest:</strong> 60s</p>
+            </div>
+        </div>
+        
+        <div class="mt-4 text-center">
+            <a href="/exercise" class="btn btn-success btn-lg">
+                <i class="fas fa-play-circle"></i> Start Exercise Session
+            </a>
+            <a href="/workout" class="btn btn-secondary">Generate New Plan</a>
+            <a href="/progress" class="btn btn-info">Track Progress</a>
+        </div>
+    </div>
+    
+    <footer class="mt-5 py-3 bg-dark text-white text-center">
+        <div class="container">
+            <p>AI Virtual Personal Trainer © 2024 | VTU Project</p>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,818 @@
+{
+  "diet_templates": {
+    "weight_loss": {
+      "name": "Weight Loss Diet Plan",
+      "goal": "weight_loss",
+      "calorie_deficit_percentage": 20,
+      "macronutrient_ratio": {
+        "protein": 35,
+        "carbohydrates": 40,
+        "fats": 25
+      },
+      "meal_frequency": 4,
+      "daily_calorie_range": {
+        "male": 1800,
+        "female": 1500
+      },
+      "sample_meal_plan": {
+        "day_1": {
+          "breakfast": {
+            "time": "8:00 AM",
+            "calories": 400,
+            "protein_g": 25,
+            "carbs_g": 40,
+            "fats_g": 15,
+            "meal_name": "Protein Oatmeal",
+            "food_items": [
+              "Oats (1/2 cup)",
+              "Protein powder (1 scoop)",
+              "Almond milk (1 cup)",
+              "Berries (1/2 cup)",
+              "Chia seeds (1 tbsp)"
+            ],
+            "preparation": "Mix oats with almond milk, cook for 3-5 minutes. Stir in protein powder and top with berries and chia seeds."
+          },
+          "mid_morning_snack": {
+            "time": "11:00 AM",
+            "calories": 150,
+            "protein_g": 10,
+            "carbs_g": 15,
+            "fats_g": 5,
+            "meal_name": "Greek Yogurt with Almonds",
+            "food_items": [
+              "Greek yogurt (150g)",
+              "Almonds (10 pieces)",
+              "Cinnamon (pinch)"
+            ],
+            "preparation": "Mix Greek yogurt with cinnamon and top with almonds."
+          },
+          "lunch": {
+            "time": "1:00 PM",
+            "calories": 500,
+            "protein_g": 35,
+            "carbs_g": 45,
+            "fats_g": 20,
+            "meal_name": "Grilled Chicken Salad",
+            "food_items": [
+              "Chicken breast (150g)",
+              "Mixed greens (2 cups)",
+              "Quinoa (1/2 cup cooked)",
+              "Avocado (1/4)",
+              "Cherry tomatoes (10 pieces)",
+              "Olive oil (1 tsp)",
+              "Lemon juice (1 tbsp)"
+            ],
+            "preparation": "Grill chicken breast. Mix greens, quinoa, avocado, and tomatoes. Dress with olive oil and lemon juice."
+          },
+          "afternoon_snack": {
+            "time": "4:00 PM",
+            "calories": 200,
+            "protein_g": 15,
+            "carbs_g": 20,
+            "fats_g": 8,
+            "meal_name": "Apple with Peanut Butter",
+            "food_items": [
+              "Apple (1 medium)",
+              "Natural peanut butter (1 tbsp)",
+              "Protein shake (optional)"
+            ],
+            "preparation": "Slice apple and serve with peanut butter."
+          },
+          "dinner": {
+            "time": "7:00 PM",
+            "calories": 450,
+            "protein_g": 30,
+            "carbs_g": 35,
+            "fats_g": 20,
+            "meal_name": "Baked Salmon with Vegetables",
+            "food_items": [
+              "Salmon fillet (150g)",
+              "Broccoli (1 cup)",
+              "Sweet potato (1 small)",
+              "Asparagus (1/2 cup)",
+              "Olive oil (1 tsp)",
+              "Garlic (2 cloves)",
+              "Lemon (1 slice)"
+            ],
+            "preparation": "Bake salmon with lemon and garlic. Roast sweet potato, broccoli, and asparagus with olive oil."
+          },
+          "total_daily": {
+            "calories": 1700,
+            "protein_g": 115,
+            "carbs_g": 155,
+            "fats_g": 68
+          }
+        },
+        "day_2": {
+          "breakfast": {
+            "time": "8:00 AM",
+            "calories": 350,
+            "protein_g": 30,
+            "carbs_g": 30,
+            "fats_g": 12,
+            "meal_name": "Vegetable Omelette",
+            "food_items": [
+              "Eggs (3 large)",
+              "Spinach (1 cup)",
+              "Bell peppers (1/2 cup)",
+              "Onion (1/4 cup)",
+              "Feta cheese (30g)",
+              "Whole wheat toast (1 slice)"
+            ],
+            "preparation": "Whisk eggs, add chopped vegetables, cook in non-stick pan. Top with feta cheese."
+          },
+          "mid_morning_snack": {
+            "time": "11:00 AM",
+            "calories": 120,
+            "protein_g": 8,
+            "carbs_g": 18,
+            "fats_g": 3,
+            "meal_name": "Protein Smoothie",
+            "food_items": [
+              "Protein powder (1 scoop)",
+              "Banana (1/2)",
+              "Spinach (1 cup)",
+              "Water or almond milk (1 cup)"
+            ],
+            "preparation": "Blend all ingredients until smooth."
+          },
+          "lunch": {
+            "time": "1:00 PM",
+            "calories": 450,
+            "protein_g": 35,
+            "carbs_g": 40,
+            "fats_g": 18,
+            "meal_name": "Turkey Wrap",
+            "food_items": [
+              "Whole wheat tortilla (1 large)",
+              "Turkey slices (100g)",
+              "Hummus (2 tbsp)",
+              "Lettuce (1 cup)",
+              "Tomato slices (3)",
+              "Cucumber slices (1/2 cup)"
+            ],
+            "preparation": "Spread hummus on tortilla, add turkey and vegetables, roll tightly."
+          },
+          "afternoon_snack": {
+            "time": "4:00 PM",
+            "calories": 180,
+            "protein_g": 12,
+            "carbs_g": 20,
+            "fats_g": 7,
+            "meal_name": "Cottage Cheese with Berries",
+            "food_items": [
+              "Cottage cheese (150g)",
+              "Mixed berries (1/2 cup)",
+              "Walnuts (5 pieces)"
+            ],
+            "preparation": "Top cottage cheese with berries and walnuts."
+          },
+          "dinner": {
+            "time": "7:00 PM",
+            "calories": 500,
+            "protein_g": 40,
+            "carbs_g": 35,
+            "fats_g": 22,
+            "meal_name": "Lean Beef Stir-fry",
+            "food_items": [
+              "Lean beef strips (150g)",
+              "Brown rice (1/2 cup cooked)",
+              "Mixed vegetables (2 cups)",
+              "Soy sauce (1 tbsp)",
+              "Ginger (1 tsp)",
+              "Garlic (2 cloves)",
+              "Sesame oil (1 tsp)"
+            ],
+            "preparation": "Stir-fry beef with vegetables in sesame oil. Add soy sauce, ginger, and garlic. Serve with brown rice."
+          },
+          "total_daily": {
+            "calories": 1600,
+            "protein_g": 125,
+            "carbs_g": 143,
+            "fats_g": 62
+          }
+        }
+      },
+      "hydration": {
+        "water_intake_ml": 3000,
+        "recommended_timing": [
+          "500ml upon waking",
+          "500ml before each meal",
+          "250ml every hour",
+          "500ml during workout"
+        ],
+        "fluids_to_avoid": [
+          "Sugary drinks",
+          "Alcohol",
+          "Fruit juices",
+          "Soda"
+        ]
+      },
+      "supplement_recommendations": [
+        {
+          "name": "Multivitamin",
+          "purpose": "Fill nutritional gaps",
+          "timing": "With breakfast"
+        },
+        {
+          "name": "Omega-3 Fish Oil",
+          "purpose": "Reduce inflammation",
+          "timing": "With meals"
+        },
+        {
+          "name": "Vitamin D",
+          "purpose": "Immune support",
+          "timing": "Morning"
+        },
+        {
+          "name": "Whey Protein",
+          "purpose": "Post-workout recovery",
+          "timing": "Within 30 minutes of workout"
+        }
+      ],
+      "weekly_shopping_list": {
+        "proteins": [
+          "Chicken breast (1kg)",
+          "Salmon fillets (500g)",
+          "Lean beef (500g)",
+          "Eggs (12 pieces)",
+          "Greek yogurt (1kg)",
+          "Cottage cheese (500g)",
+          "Protein powder (1 container)"
+        ],
+        "vegetables": [
+          "Spinach (2 bunches)",
+          "Broccoli (2 heads)",
+          "Bell peppers (4 pieces)",
+          "Tomatoes (6 pieces)",
+          "Onions (3 pieces)",
+          "Garlic (1 bulb)",
+          "Mixed greens (1 bag)"
+        ],
+        "carbohydrates": [
+          "Oats (500g)",
+          "Quinoa (500g)",
+          "Brown rice (500g)",
+          "Sweet potatoes (4 pieces)",
+          "Whole wheat bread (1 loaf)"
+        ],
+        "fats": [
+          "Avocado (3 pieces)",
+          "Almonds (200g)",
+          "Olive oil (500ml)",
+          "Peanut butter (1 jar)"
+        ],
+        "fruits": [
+          "Berries (500g)",
+          "Bananas (6 pieces)",
+          "Apples (4 pieces)"
+        ]
+      }
+    },
+    "muscle_gain": {
+      "name": "Muscle Gain Diet Plan",
+      "goal": "muscle_gain",
+      "calorie_surplus_percentage": 15,
+      "macronutrient_ratio": {
+        "protein": 35,
+        "carbohydrates": 45,
+        "fats": 20
+      },
+      "meal_frequency": 5,
+      "daily_calorie_range": {
+        "male": 3000,
+        "female": 2500
+      },
+      "sample_meal_plan": {
+        "day_1": {
+          "breakfast": {
+            "time": "7:00 AM",
+            "calories": 700,
+            "protein_g": 45,
+            "carbs_g": 85,
+            "fats_g": 20,
+            "meal_name": "Mass Gainer Oatmeal",
+            "food_items": [
+              "Oats (1 cup)",
+              "Protein powder (2 scoops)",
+              "Banana (1 large)",
+              "Peanut butter (2 tbsp)",
+              "Milk (1 cup)",
+              "Honey (1 tbsp)"
+            ],
+            "preparation": "Cook oats with milk. Mix in protein powder, top with banana slices and peanut butter. Drizzle with honey."
+          },
+          "mid_morning_snack": {
+            "time": "10:00 AM",
+            "calories": 400,
+            "protein_g": 30,
+            "carbs_g": 40,
+            "fats_g": 15,
+            "meal_name": "Protein Shake with Toast",
+            "food_items": [
+              "Protein powder (1 scoop)",
+              "Milk (1 cup)",
+              "Oats (1/4 cup)",
+              "Whole wheat toast (2 slices)",
+              "Avocado (1/2)"
+            ],
+            "preparation": "Blend protein powder, milk, and oats. Serve with avocado toast."
+          },
+          "lunch": {
+            "time": "1:00 PM",
+            "calories": 800,
+            "protein_g": 60,
+            "carbs_g": 90,
+            "fats_g": 25,
+            "meal_name": "Chicken and Rice Bowl",
+            "food_items": [
+              "Chicken breast (200g)",
+              "Brown rice (1.5 cups cooked)",
+              "Mixed vegetables (2 cups)",
+              "Black beans (1/2 cup)",
+              "Guacamole (1/4 cup)",
+              "Salsa (2 tbsp)"
+            ],
+            "preparation": "Grill chicken breast. Serve with rice, vegetables, black beans, guacamole, and salsa."
+          },
+          "pre_workout_snack": {
+            "time": "4:00 PM",
+            "calories": 300,
+            "protein_g": 20,
+            "carbs_g": 40,
+            "fats_g": 8,
+            "meal_name": "Banana with Almonds",
+            "food_items": [
+              "Banana (1 large)",
+              "Almonds (20 pieces)",
+              "Greek yogurt (100g)"
+            ],
+            "preparation": "Eat banana with almonds and Greek yogurt 1 hour before workout."
+          },
+          "post_workout": {
+            "time": "6:30 PM",
+            "calories": 400,
+            "protein_g": 40,
+            "carbs_g": 50,
+            "fats_g": 5,
+            "meal_name": "Post-Workout Shake",
+            "food_items": [
+              "Whey protein (2 scoops)",
+              "Dextrose (30g)",
+              "Banana (1)",
+              "Water (500ml)"
+            ],
+            "preparation": "Blend all ingredients. Consume within 30 minutes of workout."
+          },
+          "dinner": {
+            "time": "8:00 PM",
+            "calories": 700,
+            "protein_g": 55,
+            "carbs_g": 60,
+            "fats_g": 30,
+            "meal_name": "Steak with Sweet Potato",
+            "food_items": [
+              "Lean steak (200g)",
+              "Sweet potato (2 medium)",
+              "Asparagus (1 bunch)",
+              "Olive oil (1 tbsp)",
+              "Garlic butter (1 tbsp)"
+            ],
+            "preparation": "Grill steak to preference. Bake sweet potatoes and roast asparagus with olive oil."
+          },
+          "bedtime_snack": {
+            "time": "10:00 PM",
+            "calories": 300,
+            "protein_g": 25,
+            "carbs_g": 20,
+            "fats_g": 15,
+            "meal_name": "Casein Protein Pudding",
+            "food_items": [
+              "Casein protein (1 scoop)",
+              "Greek yogurt (150g)",
+              "Flax seeds (1 tbsp)",
+              "Berries (1/2 cup)"
+            ],
+            "preparation": "Mix casein protein with Greek yogurt. Top with flax seeds and berries."
+          },
+          "total_daily": {
+            "calories": 3600,
+            "protein_g": 275,
+            "carbs_g": 385,
+            "fats_g": 118
+          }
+        }
+      },
+      "workout_nutrition": {
+        "pre_workout": {
+          "timing": "1-2 hours before",
+          "macros": "Moderate carbs, moderate protein, low fat",
+          "sample_meal": "Oatmeal with banana and protein powder",
+          "hydration": "500ml water"
+        },
+        "intra_workout": {
+          "timing": "During workout",
+          "macros": "BCAAs or essential amino acids",
+          "sample": "BCAA drink",
+          "hydration": "Sip water throughout"
+        },
+        "post_workout": {
+          "timing": "Within 30 minutes",
+          "macros": "Fast protein, fast carbs",
+          "sample_meal": "Whey protein with dextrose",
+          "hydration": "Electrolyte drink"
+        }
+      },
+      "supplement_recommendations": [
+        {
+          "name": "Creatine Monohydrate",
+          "dosage": "5g daily",
+          "purpose": "Increase strength and muscle mass",
+          "timing": "Post-workout or anytime"
+        },
+        {
+          "name": "BCAAs",
+          "dosage": "5-10g during workout",
+          "purpose": "Reduce muscle breakdown",
+          "timing": "During workout"
+        },
+        {
+          "name": "Beta-Alanine",
+          "dosage": "3-5g daily",
+          "purpose": "Increase endurance",
+          "timing": "Pre-workout"
+        },
+        {
+          "name": "ZMA",
+          "dosage": "Before bed",
+          "purpose": "Improve sleep and recovery",
+          "timing": "30 minutes before sleep"
+        }
+      ]
+    },
+    "maintenance": {
+      "name": "Maintenance Diet Plan",
+      "goal": "maintain_weight",
+      "calorie_deficit_percentage": 0,
+      "macronutrient_ratio": {
+        "protein": 30,
+        "carbohydrates": 45,
+        "fats": 25
+      },
+      "meal_frequency": 3,
+      "daily_calorie_range": {
+        "male": 2500,
+        "female": 2000
+      },
+      "sample_meal_plan": {
+        "day_1": {
+          "breakfast": {
+            "time": "8:00 AM",
+            "calories": 500,
+            "protein_g": 25,
+            "carbs_g": 60,
+            "fats_g": 18,
+            "meal_name": "Avocado Toast with Eggs",
+            "food_items": [
+              "Whole grain bread (2 slices)",
+              "Avocado (1/2)",
+              "Eggs (2 large)",
+              "Spinach (1 cup)",
+              "Cherry tomatoes (1/2 cup)"
+            ],
+            "preparation": "Toast bread, mash avocado on top. Cook eggs as preferred. Serve with spinach and tomatoes."
+          },
+          "lunch": {
+            "time": "1:00 PM",
+            "calories": 700,
+            "protein_g": 40,
+            "carbs_g": 75,
+            "fats_g": 25,
+            "meal_name": "Quinoa Buddha Bowl",
+            "food_items": [
+              "Quinoa (1 cup cooked)",
+              "Chickpeas (1/2 cup)",
+              "Roasted vegetables (2 cups)",
+              "Tahini dressing (2 tbsp)",
+              "Pumpkin seeds (1 tbsp)",
+              "Feta cheese (30g)"
+            ],
+            "preparation": "Combine quinoa, chickpeas, and roasted vegetables. Top with tahini dressing, pumpkin seeds, and feta."
+          },
+          "dinner": {
+            "time": "7:00 PM",
+            "calories": 600,
+            "protein_g": 35,
+            "carbs_g": 50,
+            "fats_g": 30,
+            "meal_name": "Salmon with Roasted Vegetables",
+            "food_items": [
+              "Salmon fillet (150g)",
+              "Mixed vegetables (2 cups)",
+              "Olive oil (1 tbsp)",
+              "Herbs and spices",
+              "Brown rice (1/2 cup cooked)"
+            ],
+            "preparation": "Bake salmon with herbs. Roast vegetables with olive oil. Serve with brown rice."
+          },
+          "snacks": {
+            "time": "3:00 PM",
+            "calories": 200,
+            "protein_g": 10,
+            "carbs_g": 25,
+            "fats_g": 8,
+            "meal_name": "Fruit and Nut Mix",
+            "food_items": [
+              "Mixed nuts (30g)",
+              "Dried fruit (30g)",
+              "Dark chocolate (2 squares)"
+            ],
+            "preparation": "Mix nuts and dried fruit. Enjoy with dark chocolate."
+          },
+          "total_daily": {
+            "calories": 2000,
+            "protein_g": 110,
+            "carbs_g": 210,
+            "fats_g": 81
+          }
+        }
+      }
+    }
+  },
+  "dietary_restrictions": {
+    "vegetarian": {
+      "protein_sources": [
+        "Tofu",
+        "Tempeh",
+        "Lentils",
+        "Chickpeas",
+        "Black beans",
+        "Quinoa",
+        "Greek yogurt",
+        "Eggs",
+        "Cheese"
+      ],
+      "sample_meal_replacements": {
+        "chicken": "Tofu or tempeh",
+        "beef": "Lentils or mushrooms",
+        "fish": "Seaweed or algae supplements for Omega-3"
+      }
+    },
+    "vegan": {
+      "protein_sources": [
+        "Tofu",
+        "Tempeh",
+        "Seitan",
+        "Lentils",
+        "Chickpeas",
+        "Black beans",
+        "Pea protein",
+        "Hemp seeds",
+        "Nutritional yeast"
+      ],
+      "essential_nutrients": {
+        "vitamin_b12": "Fortified foods or supplements",
+        "iron": "Legumes, spinach, fortified cereals",
+        "calcium": "Fortified plant milks, tofu, leafy greens",
+        "omega_3": "Flax seeds, chia seeds, walnuts"
+      }
+    },
+    "gluten_free": {
+      "allowed_grains": [
+        "Rice",
+        "Quinoa",
+        "Buckwheat",
+        "Millet",
+        "Amaranth",
+        "Corn",
+        "Oats (certified gluten-free)"
+      ],
+      "foods_to_avoid": [
+        "Wheat",
+        "Barley",
+        "Rye",
+        "Most breads",
+        "Pasta (unless gluten-free)",
+        "Beer"
+      ]
+    },
+    "dairy_free": {
+      "milk_alternatives": [
+        "Almond milk",
+        "Soy milk",
+        "Oat milk",
+        "Coconut milk",
+        "Rice milk"
+      ],
+      "calcium_sources": [
+        "Fortified plant milks",
+        "Tofu (calcium-set)",
+        "Leafy greens",
+        "Almonds",
+        "Sesame seeds"
+      ]
+    },
+    "nut_free": {
+      "protein_alternatives": [
+        "Sunflower seeds",
+        "Pumpkin seeds",
+        "Sesame seeds",
+        "Soy products",
+        "Legumes"
+      ],
+      "fat_sources": [
+        "Avocado",
+        "Olive oil",
+        "Coconut oil",
+        "Seeds",
+        "Dairy (if not allergic)"
+      ]
+    }
+  },
+  "meal_timing_strategies": {
+    "intermittent_fasting_16_8": {
+      "eating_window": "12:00 PM - 8:00 PM",
+      "fasting_window": "8:00 PM - 12:00 PM",
+      "meal_schedule": [
+        "12:00 PM: First meal (largest)",
+        "3:00 PM: Snack",
+        "6:00 PM: Dinner",
+        "7:30 PM: Final snack"
+      ],
+      "hydration_during_fast": "Water, black coffee, herbal tea"
+    },
+    "meal_every_3_hours": {
+      "schedule": [
+        "7:00 AM: Breakfast",
+        "10:00 AM: Snack",
+        "1:00 PM: Lunch",
+        "4:00 PM: Snack",
+        "7:00 PM: Dinner",
+        "10:00 PM: Bedtime snack (optional)"
+      ],
+      "benefits": "Stable blood sugar, consistent energy"
+    },
+    "pre_post_workout_focus": {
+      "workout_at_6pm": [
+        "3:00 PM: Pre-workout meal (carbs + protein)",
+        "6:00 PM: Workout",
+        "6:30 PM: Post-workout shake",
+        "7:30 PM: Dinner"
+      ],
+      "workout_at_7am": [
+        "6:00 AM: Pre-workout snack",
+        "7:00 AM: Workout",
+        "7:30 AM: Post-workout breakfast",
+        "10:00 AM: Snack"
+      ]
+    }
+  },
+  "hydration_guidelines": {
+    "daily_water_intake": {
+      "formula": "Body weight (kg) × 30 = ml per day",
+      "example_70kg": "70 × 30 = 2100ml (2.1 liters)"
+    },
+    "workout_hydration": {
+      "before": "500ml 2 hours before",
+      "during": "250ml every 15 minutes",
+      "after": "500ml per pound lost during workout"
+    },
+    "signs_of_dehydration": [
+      "Dark yellow urine",
+      "Dry mouth",
+      "Fatigue",
+      "Headaches",
+      "Dizziness"
+    ],
+    "electrolyte_sources": [
+      "Coconut water",
+      "Bananas",
+      "Avocado",
+      "Leafy greens",
+      "Electrolyte tablets"
+    ]
+  },
+  "portion_control": {
+    "protein_portion": {
+      "visual_cue": "Size of your palm",
+      "weight": "100-150g cooked",
+      "examples": "Chicken breast, fish fillet, lean beef"
+    },
+    "carb_portion": {
+      "visual_cue": "Size of your clenched fist",
+      "weight": "150-200g cooked",
+      "examples": "Rice, pasta, potatoes, quinoa"
+    },
+    "vegetable_portion": {
+      "visual_cue": "Size of two fists",
+      "weight": "Unlimited (non-starchy)",
+      "examples": "Broccoli, spinach, peppers, carrots"
+    },
+    "fat_portion": {
+      "visual_cue": "Size of your thumb",
+      "weight": "1 tablespoon",
+      "examples": "Oil, butter, nuts, avocado"
+    }
+  },
+  "nutrition_tracking": {
+    "macronutrient_calculations": {
+      "protein": "1.6-2.2g per kg body weight",
+      "carbs": "3-5g per kg body weight",
+      "fats": "0.8-1g per kg body weight"
+    },
+    "calorie_calculation_formulas": {
+      "bmr_mifflin_st_jeor": {
+        "male": "10 × weight(kg) + 6.25 × height(cm) - 5 × age(y) + 5",
+        "female": "10 × weight(kg) + 6.25 × height(cm) - 5 × age(y) - 161"
+      },
+      "activity_multipliers": {
+        "sedentary": "BMR × 1.2",
+        "lightly_active": "BMR × 1.375",
+        "moderately_active": "BMR × 1.55",
+        "very_active": "BMR × 1.725",
+        "extra_active": "BMR × 1.9"
+      }
+    }
+  },
+  "recipe_database": {
+    "high_protein_recipes": [
+      {
+        "name": "Protein Pancakes",
+        "ingredients": [
+          "Oats (1/2 cup)",
+          "Protein powder (1 scoop)",
+          "Egg whites (3)",
+          "Banana (1/2)",
+          "Baking powder (1 tsp)"
+        ],
+        "instructions": "Blend all ingredients. Cook on non-stick pan. Top with berries.",
+        "nutrition": {
+          "calories": 350,
+          "protein_g": 35,
+          "carbs_g": 40,
+          "fats_g": 5
+        }
+      },
+      {
+        "name": "Greek Yogurt Chicken",
+        "ingredients": [
+          "Chicken breast (200g)",
+          "Greek yogurt (100g)",
+          "Lemon juice (1 tbsp)",
+          "Garlic (2 cloves)",
+          "Herbs (oregano, thyme)"
+        ],
+        "instructions": "Marinate chicken in yogurt mixture for 2 hours. Bake at 200°C for 25 minutes.",
+        "nutrition": {
+          "calories": 350,
+          "protein_g": 55,
+          "carbs_g": 8,
+          "fats_g": 10
+        }
+      }
+    ],
+    "quick_meal_prep": [
+      {
+        "name": "Overnight Oats",
+        "ingredients": [
+          "Oats (1/2 cup)",
+          "Greek yogurt (100g)",
+          "Milk (1/2 cup)",
+          "Chia seeds (1 tbsp)",
+          "Berries (1/2 cup)"
+        ],
+        "instructions": "Mix all ingredients. Refrigerate overnight.",
+        "prep_time": "5 minutes",
+        "serves": 1
+      },
+      {
+        "name": "Chicken and Veggie Bake",
+        "ingredients": [
+          "Chicken breast (500g)",
+          "Broccoli (2 cups)",
+          "Bell peppers (2)",
+          "Sweet potato (2)",
+          "Olive oil (2 tbsp)"
+        ],
+        "instructions": "Chop ingredients, season, bake at 200°C for 30 minutes.",
+        "prep_time": "15 minutes",
+        "serves": 4
+      }
+    ]
+  },
+  "progress_tracking": {
+    "weekly_checkpoints": [
+      "Weigh yourself Monday morning",
+      "Take progress photos every 2 weeks",
+      "Measure waist circumference weekly",
+      "Track energy levels daily",
+      "Monitor sleep quality"
+    ],
+    "adjustment_triggers": {
+      "weight_loss_stalled": "Reduce calories by 10% or increase activity",
+      "weight_gain_too_fast": "Reduce calorie surplus by 5%",
+      "low_energy": "Increase carbs or overall calories",
+      "poor_recovery": "Increase protein or overall calories"
+    }
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "exercises": {
+    "strength": [
+      {
+        "id": "bicep_curl_001",
+        "name": "Bicep Curl",
+        "category": "strength",
+        "difficulty": "beginner",
+        "equipment": ["dumbbells", "barbell", "resistance_bands"],
+        "muscles_worked": ["biceps", "forearms"],
+        "description": "An isolation exercise that targets the biceps brachii muscle.",
+        "instructions": [
+          "Stand with feet shoulder-width apart",
+          "Hold weights with palms facing forward",
+          "Keep elbows close to your torso",
+          "Curl weights toward shoulders",
+          "Lower weights back to starting position with control"
+        ],
+        "form_guidelines": {
+          "elbow_angle_range": [30, 160],
+          "shoulder_movement": "minimal",
+          "back_position": "straight",
+          "core_engaged": true
+        },
+        "common_mistakes": [
+          "Swinging the weights",
+          "Moving elbows away from body",
+          "Not going through full range of motion",
+          "Arching back"
+        ],
+        "calories_per_minute": 4.5,
+        "reps_range": {
+          "beginner": [8, 12],
+          "intermediate": [10, 15],
+          "advanced": [12, 20]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 60,
+        "video_url": "https://example.com/bicep_curl.mp4"
+      },
+      {
+        "id": "squat_001",
+        "name": "Squat",
+        "category": "strength",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight", "barbell", "dumbbells"],
+        "muscles_worked": ["quadriceps", "glutes", "hamstrings", "core"],
+        "description": "A compound exercise that works multiple muscle groups in the lower body.",
+        "instructions": [
+          "Stand with feet shoulder-width apart or slightly wider",
+          "Keep chest up and back straight",
+          "Lower body as if sitting in a chair",
+          "Go down until thighs are parallel to ground",
+          "Push through heels to return to starting position"
+        ],
+        "form_guidelines": {
+          "knee_angle_range": [70, 170],
+          "knee_position": "Should not go past toes",
+          "back_position": "straight_neutral",
+          "depth": "thighs_parallel"
+        },
+        "common_mistakes": [
+          "Knees caving inward",
+          "Heels lifting off ground",
+          "Leaning too far forward",
+          "Not going deep enough"
+        ],
+        "calories_per_minute": 8.5,
+        "reps_range": {
+          "beginner": [8, 12],
+          "intermediate": [10, 15],
+          "advanced": [12, 20]
+        },
+        "sets_range": {
+          "beginner": [3, 4],
+          "intermediate": [4, 5],
+          "advanced": [5, 6]
+        },
+        "rest_time_seconds": 90,
+        "video_url": "https://example.com/squat.mp4"
+      },
+      {
+        "id": "pushup_001",
+        "name": "Pushup",
+        "category": "strength",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight"],
+        "muscles_worked": ["chest", "shoulders", "triceps", "core"],
+        "description": "A bodyweight exercise that strengthens the upper body and core.",
+        "instructions": [
+          "Start in plank position with hands shoulder-width apart",
+          "Keep body in straight line from head to heels",
+          "Lower chest toward ground by bending elbows",
+          "Keep elbows at 45-degree angle to body",
+          "Push back up to starting position"
+        ],
+        "form_guidelines": {
+          "elbow_angle_range": [80, 170],
+          "body_alignment": "straight_line",
+          "chest_to_ground": "3-5 inches",
+          "core_engaged": true
+        },
+        "variations": [
+          "knee_pushup",
+          "incline_pushup",
+          "decline_pushup",
+          "diamond_pushup"
+        ],
+        "common_mistakes": [
+          "Sagging hips",
+          "Dropping head",
+          "Flaring elbows out",
+          "Not going full range"
+        ],
+        "calories_per_minute": 7.0,
+        "reps_range": {
+          "beginner": [5, 10],
+          "intermediate": [10, 20],
+          "advanced": [20, 30]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 60,
+        "video_url": "https://example.com/pushup.mp4"
+      },
+      {
+        "id": "pullup_001",
+        "name": "Pullup",
+        "category": "strength",
+        "difficulty": "intermediate",
+        "equipment": ["pullup_bar"],
+        "muscles_worked": ["back", "biceps", "forearms", "shoulders"],
+        "description": "An upper body compound exercise that primarily targets the back muscles.",
+        "instructions": [
+          "Grab bar with palms facing away, wider than shoulder width",
+          "Hang with arms fully extended",
+          "Pull body up until chin is above bar",
+          "Squeeze back muscles at top",
+          "Lower body with control to starting position"
+        ],
+        "form_guidelines": {
+          "grip_width": "wider_than_shoulders",
+          "range_of_motion": "full_extension_to_chin_above",
+          "body_movement": "minimal_swinging",
+          "scapular_engagement": true
+        },
+        "variations": [
+          "chinup",
+          "neutral_grip_pullup",
+          "wide_grip_pullup",
+          "assisted_pullup"
+        ],
+        "common_mistakes": [
+          "Using momentum/swinging",
+          "Not going full range",
+          "Shrugging shoulders",
+          "Kipping excessively"
+        ],
+        "calories_per_minute": 6.5,
+        "reps_range": {
+          "beginner": [1, 3],
+          "intermediate": [5, 10],
+          "advanced": [10, 20]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 120,
+        "video_url": "https://example.com/pullup.mp4"
+      },
+      {
+        "id": "lunge_001",
+        "name": "Lunge",
+        "category": "strength",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight", "dumbbells", "barbell"],
+        "muscles_worked": ["quadriceps", "glutes", "hamstrings", "calves"],
+        "description": "A unilateral lower body exercise that improves balance and strength.",
+        "instructions": [
+          "Stand with feet hip-width apart",
+          "Take a step forward with one leg",
+          "Lower hips until both knees are bent at 90 degrees",
+          "Front knee should be above ankle",
+          "Back knee should hover just above ground",
+          "Push through front heel to return to start"
+        ],
+        "form_guidelines": {
+          "front_knee_angle": 90,
+          "back_knee_angle": 90,
+          "torso_position": "upright",
+          "step_length": "comfortable_stance"
+        },
+        "variations": [
+          "reverse_lunge",
+          "walking_lunge",
+          "side_lunge",
+          "curtsy_lunge"
+        ],
+        "common_mistakes": [
+          "Front knee going past toes",
+          "Leaning forward too much",
+          "Not going low enough",
+          "Losing balance"
+        ],
+        "calories_per_minute": 6.0,
+        "reps_range": {
+          "beginner": [8, 12],
+          "intermediate": [12, 16],
+          "advanced": [16, 20]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 60,
+        "video_url": "https://example.com/lunge.mp4"
+      }
+    ],
+    "core": [
+      {
+        "id": "plank_001",
+        "name": "Plank",
+        "category": "core",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight"],
+        "muscles_worked": ["core", "shoulders", "glutes"],
+        "description": "An isometric core exercise that builds endurance and stability.",
+        "instructions": [
+          "Start in pushup position but rest on forearms",
+          "Keep body in straight line from head to heels",
+          "Engage core and glutes",
+          "Hold position for specified time",
+          "Keep breathing steadily"
+        ],
+        "form_guidelines": {
+          "body_alignment": "straight_line",
+          "hip_position": "neutral",
+          "neck_position": "neutral_looking_down",
+          "breathing": "steady"
+        },
+        "variations": [
+          "side_plank",
+          "forearm_plank",
+          "high_plank",
+          "plank_with_leg_lift"
+        ],
+        "common_mistakes": [
+          "Sagging hips",
+          "Lifting hips too high",
+          "Holding breath",
+          "Looking up"
+        ],
+        "calories_per_minute": 3.5,
+        "duration_range": {
+          "beginner": [15, 30],
+          "intermediate": [30, 60],
+          "advanced": [60, 120]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 45,
+        "video_url": "https://example.com/plank.mp4"
+      },
+      {
+        "id": "crunch_001",
+        "name": "Crunch",
+        "category": "core",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight", "exercise_mat"],
+        "muscles_worked": ["rectus_abdominis", "obliques"],
+        "description": "A basic abdominal exercise that targets the upper abs.",
+        "instructions": [
+          "Lie on back with knees bent and feet flat",
+          "Place hands behind head or crossed on chest",
+          "Engage core and lift shoulder blades off ground",
+          "Exhale as you crunch up",
+          "Inhale as you lower back down"
+        ],
+        "form_guidelines": {
+          "neck_position": "neutral",
+          "range_of_motion": "shoulder_blades_off_ground",
+          "breathing": "exhale_up_inhale_down",
+          "pace": "controlled"
+        },
+        "common_mistakes": [
+          "Pulling on neck",
+          "Using momentum",
+          "Going too fast",
+          "Not engaging core"
+        ],
+        "calories_per_minute": 4.0,
+        "reps_range": {
+          "beginner": [10, 15],
+          "intermediate": [15, 25],
+          "advanced": [25, 35]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 30,
+        "video_url": "https://example.com/crunch.mp4"
+      },
+      {
+        "id": "leg_raise_001",
+        "name": "Leg Raise",
+        "category": "core",
+        "difficulty": "intermediate",
+        "equipment": ["bodyweight", "exercise_mat"],
+        "muscles_worked": ["lower_abs", "hip_flexors", "core"],
+        "description": "An abdominal exercise that targets the lower abs.",
+        "instructions": [
+          "Lie flat on back with legs extended",
+          "Place hands under glutes for support",
+          "Keep legs straight and raise them to 90 degrees",
+          "Lower legs slowly without touching ground",
+          "Maintain core engagement throughout"
+        ],
+        "form_guidelines": {
+          "leg_position": "straight",
+          "lower_back": "pressed_to_ground",
+          "range_of_motion": "full",
+          "pace": "slow_controlled"
+        },
+        "variations": [
+          "hanging_leg_raise",
+          "bent_knee_leg_raise",
+          "flutter_kicks"
+        ],
+        "common_mistakes": [
+          "Arching lower back",
+          "Using momentum",
+          "Not going full range",
+          "Going too fast"
+        ],
+        "calories_per_minute": 4.5,
+        "reps_range": {
+          "beginner": [8, 12],
+          "intermediate": [12, 20],
+          "advanced": [20, 30]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 45,
+        "video_url": "https://example.com/leg_raise.mp4"
+      },
+      {
+        "id": "russian_twist_001",
+        "name": "Russian Twist",
+        "category": "core",
+        "difficulty": "intermediate",
+        "equipment": ["bodyweight", "medicine_ball", "dumbbell"],
+        "muscles_worked": ["obliques", "core", "shoulders"],
+        "description": "A rotational core exercise that targets the obliques.",
+        "instructions": [
+          "Sit on ground with knees bent and feet elevated",
+          "Lean back slightly to engage core",
+          "Hold weight with both hands",
+          "Rotate torso to touch weight to ground on one side",
+          "Rotate to other side, keeping hips stable"
+        ],
+        "form_guidelines": {
+          "back_position": "slight_lean",
+          "rotation_range": "comfortable_twist",
+          "hip_stability": "minimal_movement",
+          "breathing": "controlled"
+        },
+        "common_mistakes": [
+          "Using momentum",
+          "Not controlling rotation",
+          "Leaning too far back",
+          "Rounding shoulders"
+        ],
+        "calories_per_minute": 5.0,
+        "reps_range": {
+          "beginner": [10, 15],
+          "intermediate": [15, 25],
+          "advanced": [25, 35]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "rest_time_seconds": 45,
+        "video_url": "https://example.com/russian_twist.mp4"
+      }
+    ],
+    "cardio": [
+      {
+        "id": "jumping_jacks_001",
+        "name": "Jumping Jacks",
+        "category": "cardio",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight"],
+        "muscles_worked": ["full_body", "cardiovascular"],
+        "description": "A full-body cardiovascular exercise that improves coordination.",
+        "instructions": [
+          "Stand with feet together and arms at sides",
+          "Jump while spreading legs shoulder-width apart",
+          "Simultaneously raise arms overhead",
+          "Jump back to starting position",
+          "Maintain steady rhythm"
+        ],
+        "form_guidelines": {
+          "landing": "soft_on_balls_of_feet",
+          "arm_movement": "full_range",
+          "pace": "steady_rhythm",
+          "breathing": "controlled"
+        },
+        "common_mistakes": [
+          "Locking knees on landing",
+          "Not using full arm range",
+          "Going too fast with poor form",
+          "Holding breath"
+        ],
+        "calories_per_minute": 8.0,
+        "duration_range": {
+          "beginner": [30, 60],
+          "intermediate": [60, 120],
+          "advanced": [120, 180]
+        },
+        "sets_range": {
+          "beginner": [3, 4],
+          "intermediate": [4, 5],
+          "advanced": [5, 6]
+        },
+        "rest_time_seconds": 30,
+        "video_url": "https://example.com/jumping_jacks.mp4"
+      },
+      {
+        "id": "high_knees_001",
+        "name": "High Knees",
+        "category": "cardio",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight"],
+        "muscles_worked": ["legs", "core", "cardiovascular"],
+        "description": "A dynamic cardio exercise that improves coordination and leg strength.",
+        "instructions": [
+          "Stand with feet hip-width apart",
+          "Run in place while lifting knees as high as possible",
+          "Use arms to help with momentum",
+          "Land softly on balls of feet",
+          "Maintain quick pace"
+        ],
+        "form_guidelines": {
+          "knee_height": "hip_level_or_higher",
+          "posture": "upright",
+          "landing": "soft",
+          "pace": "quick_controlled"
+        },
+        "common_mistakes": [
+          "Leaning too far back",
+          "Not lifting knees high enough",
+          "Heavy landing",
+          "Poor arm coordination"
+        ],
+        "calories_per_minute": 9.5,
+        "duration_range": {
+          "beginner": [30, 45],
+          "intermediate": [45, 60],
+          "advanced": [60, 90]
+        },
+        "sets_range": {
+          "beginner": [3, 4],
+          "intermediate": [4, 5],
+          "advanced": [5, 6]
+        },
+        "rest_time_seconds": 45,
+        "video_url": "https://example.com/high_knees.mp4"
+      },
+      {
+        "id": "mountain_climbers_001",
+        "name": "Mountain Climbers",
+        "category": "cardio",
+        "difficulty": "intermediate",
+        "equipment": ["bodyweight"],
+        "muscles_worked": ["core", "shoulders", "legs", "cardiovascular"],
+        "description": "A full-body cardio exercise that combines core strength and endurance.",
+        "instructions": [
+          "Start in high plank position",
+          "Bring one knee toward chest",
+          "Quickly switch legs in running motion",
+          "Keep hips low and core engaged",
+          "Maintain steady pace"
+        ],
+        "form_guidelines": {
+          "hip_position": "low_stable",
+          "core_engagement": "constant",
+          "pace": "controlled_fast",
+          "shoulder_stability": "maintained"
+        },
+        "common_mistakes": [
+          "Hips lifting too high",
+          "Arching back",
+          "Going too fast with poor form",
+          "Not engaging core"
+        ],
+        "calories_per_minute": 10.0,
+        "duration_range": {
+          "beginner": [30, 45],
+          "intermediate": [45, 60],
+          "advanced": [60, 90]
+        },
+        "sets_range": {
+          "beginner": [3, 4],
+          "intermediate": [4, 5],
+          "advanced": [5, 6]
+        },
+        "rest_time_seconds": 60,
+        "video_url": "https://example.com/mountain_climbers.mp4"
+      }
+    ],
+    "flexibility": [
+      {
+        "id": "hamstring_stretch_001",
+        "name": "Hamstring Stretch",
+        "category": "flexibility",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight", "exercise_mat"],
+        "muscles_worked": ["hamstrings", "lower_back"],
+        "description": "A static stretch that improves flexibility in the hamstrings.",
+        "instructions": [
+          "Sit on ground with one leg extended",
+          "Bend other leg with foot against inner thigh",
+          "Reach toward toes of extended leg",
+          "Hold stretch without bouncing",
+          "Keep back straight"
+        ],
+        "form_guidelines": {
+          "back_position": "straight",
+          "stretch_intensity": "gentle_pull",
+          "duration": "20-30_seconds",
+          "breathing": "deep_relaxed"
+        },
+        "common_mistakes": [
+          "Rounding back",
+          "Bouncing",
+          "Overstretching",
+          "Holding breath"
+        ],
+        "duration_range": {
+          "beginner": [20, 30],
+          "intermediate": [30, 45],
+          "advanced": [45, 60]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "video_url": "https://example.com/hamstring_stretch.mp4"
+      },
+      {
+        "id": "quad_stretch_001",
+        "name": "Quadriceps Stretch",
+        "category": "flexibility",
+        "difficulty": "beginner",
+        "equipment": ["bodyweight", "wall_for_balance"],
+        "muscles_worked": ["quadriceps", "hip_flexors"],
+        "description": "A standing stretch that targets the front thigh muscles.",
+        "instructions": [
+          "Stand tall holding onto wall or chair for balance",
+          "Bend one knee and grasp ankle",
+          "Gently pull heel toward glute",
+          "Keep knees together and torso upright",
+          "Hold stretch without leaning forward"
+        ],
+        "form_guidelines": {
+          "knee_alignment": "pointing_down",
+          "hip_position": "neutral",
+          "stretch_intensity": "gentle",
+          "balance": "stable"
+        },
+        "common_mistakes": [
+          "Leaning forward",
+          "Knee pointing out",
+          "Overarching back",
+          "Bouncing"
+        ],
+        "duration_range": {
+          "beginner": [20, 30],
+          "intermediate": [30, 45],
+          "advanced": [45, 60]
+        },
+        "sets_range": {
+          "beginner": [2, 3],
+          "intermediate": [3, 4],
+          "advanced": [4, 5]
+        },
+        "video_url": "https://example.com/quad_stretch.mp4"
+      }
+    ]
+  },
+  "exercise_categories": {
+    "strength": {
+      "description": "Exercises that build muscle strength and size",
+      "benefits": ["Increased muscle mass", "Improved bone density", "Boosted metabolism", "Better posture"],
+      "recommended_frequency": "2-4 times per week"
+    },
+    "core": {
+      "description": "Exercises that strengthen the abdominal and back muscles",
+      "benefits": ["Improved balance", "Better posture", "Reduced back pain", "Enhanced athletic performance"],
+      "recommended_frequency": "3-5 times per week"
+    },
+    "cardio": {
+      "description": "Exercises that increase heart rate and improve cardiovascular health",
+      "benefits": ["Improved heart health", "Increased endurance", "Weight management", "Better mood"],
+      "recommended_frequency": "3-5 times per week"
+    },
+    "flexibility": {
+      "description": "Exercises that improve range of motion and reduce muscle stiffness",
+      "benefits": ["Improved flexibility", "Reduced injury risk", "Better posture", "Stress relief"],
+      "recommended_frequency": "Daily"
+    }
+  },
+  "workout_templates": {
+    "full_body_beginner": {
+      "name": "Full Body Beginner",
+      "exercises": ["squat_001", "pushup_001", "bicep_curl_001", "plank_001", "hamstring_stretch_001"],
+      "sets": 3,
+      "reps": [10, 12],
+      "rest_between_sets": 60,
+      "total_duration_minutes": 30
+    },
+    "upper_body_focus": {
+      "name": "Upper Body Focus",
+      "exercises": ["pushup_001", "bicep_curl_001", "pullup_001", "plank_001", "russian_twist_001"],
+      "sets": 4,
+      "reps": [8, 12],
+      "rest_between_sets": 90,
+      "total_duration_minutes": 45
+    },
+    "lower_body_focus": {
+      "name": "Lower Body Focus",
+      "exercises": ["squat_001", "lunge_001", "leg_raise_001", "hamstring_stretch_001", "quad_stretch_001"],
+      "sets": 4,
+      "reps": [12, 15],
+      "rest_between_sets": 75,
+      "total_duration_minutes": 40
+    },
+    "hiit_cardio": {
+      "name": "HIIT Cardio",
+      "exercises": ["jumping_jacks_001", "high_knees_001", "mountain_climbers_001", "plank_001"],
+      "work_interval": 30,
+      "rest_interval": 15,
+      "rounds": 8,
+      "total_duration_minutes": 20
+    }
+  },
+  "exercise_progressions": {
+    "pushup": ["wall_pushup", "incline_pushup", "knee_pushup", "standard_pushup", "decline_pushup", "one_arm_pushup"],
+    "squat": ["chair_squat", "bodyweight_squat", "goblet_squat", "barbell_squat", "front_squat", "overhead_squat"],
+    "pullup": ["flexed_arm_hang", "negative_pullups", "assisted_pullups", "standard_pullups", "weighted_pullups"],
+    "plank": ["knee_plank", "forearm_plank", "standard_plank", "side_plank", "plank_with_leg_lift", "plank_with_arm_lift"]
+  }
+}

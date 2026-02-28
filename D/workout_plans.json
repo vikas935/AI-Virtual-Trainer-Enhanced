@@ -1,0 +1,136 @@
+{
+  "plans": {
+    "weight_loss_beginner": {
+      "name": "Weight Loss Beginner",
+      "goal": "weight_loss",
+      "level": "beginner",
+      "duration_weeks": 8,
+      "weekly_schedule": {
+        "monday": {
+          "type": "cardio",
+          "exercises": ["jumping_jacks_001", "high_knees_001", "mountain_climbers_001"],
+          "duration_minutes": 30,
+          "intensity": "moderate"
+        },
+        "tuesday": {
+          "type": "strength",
+          "exercises": ["squat_001", "pushup_001", "bicep_curl_001", "plank_001"],
+          "sets": 3,
+          "reps": [12, 15],
+          "duration_minutes": 40
+        },
+        "wednesday": {
+          "type": "active_recovery",
+          "exercises": ["hamstring_stretch_001", "quad_stretch_001"],
+          "duration_minutes": 20,
+          "intensity": "low"
+        },
+        "thursday": {
+          "type": "cardio",
+          "exercises": ["jumping_jacks_001", "high_knees_001", "mountain_climbers_001"],
+          "duration_minutes": 35,
+          "intensity": "moderate"
+        },
+        "friday": {
+          "type": "strength",
+          "exercises": ["lunge_001", "pushup_001", "crunch_001", "leg_raise_001"],
+          "sets": 3,
+          "reps": [12, 15],
+          "duration_minutes": 40
+        },
+        "saturday": {
+          "type": "cardio",
+          "exercises": ["jumping_jacks_001", "high_knees_001"],
+          "duration_minutes": 25,
+          "intensity": "low"
+        },
+        "sunday": {
+          "type": "rest",
+          "activities": ["walking", "stretching"],
+          "duration_minutes": 0,
+          "intensity": "rest"
+        }
+      },
+      "weekly_calorie_target": 3500,
+      "progression_rate": "10%_increase_weekly"
+    },
+    "muscle_gain_intermediate": {
+      "name": "Muscle Gain Intermediate",
+      "goal": "muscle_gain",
+      "level": "intermediate",
+      "duration_weeks": 12,
+      "weekly_schedule": {
+        "monday": {
+          "type": "upper_body",
+          "exercises": ["pushup_001", "bicep_curl_001", "pullup_001", "russian_twist_001"],
+          "sets": 4,
+          "reps": [8, 12],
+          "duration_minutes": 50
+        },
+        "tuesday": {
+          "type": "lower_body",
+          "exercises": ["squat_001", "lunge_001", "leg_raise_001", "plank_001"],
+          "sets": 4,
+          "reps": [10, 15],
+          "duration_minutes": 50
+        },
+        "wednesday": {
+          "type": "active_recovery",
+          "exercises": ["hamstring_stretch_001", "quad_stretch_001"],
+          "duration_minutes": 30,
+          "intensity": "low"
+        },
+        "thursday": {
+          "type": "upper_body",
+          "exercises": ["pushup_001", "bicep_curl_001", "pullup_001", "russian_twist_001"],
+          "sets": 4,
+          "reps": [8, 12],
+          "duration_minutes": 50
+        },
+        "friday": {
+          "type": "lower_body",
+          "exercises": ["squat_001", "lunge_001", "leg_raise_001", "plank_001"],
+          "sets": 4,
+          "reps": [10, 15],
+          "duration_minutes": 50
+        },
+        "saturday": {
+          "type": "cardio",
+          "exercises": ["jumping_jacks_001", "high_knees_001"],
+          "duration_minutes": 30,
+          "intensity": "moderate"
+        },
+        "sunday": {
+          "type": "rest",
+          "activities": [],
+          "duration_minutes": 0,
+          "intensity": "complete_rest"
+        }
+      },
+      "weekly_calorie_target": 2800,
+      "progression_rate": "5-10%_increase_weekly"
+    }
+  },
+  "plan_selection_criteria": {
+    "weight_loss": {
+      "beginner": "weight_loss_beginner",
+      "intermediate": "weight_loss_intermediate",
+      "advanced": "weight_loss_advanced"
+    },
+    "muscle_gain": {
+      "beginner": "muscle_gain_beginner",
+      "intermediate": "muscle_gain_intermediate",
+      "advanced": "muscle_gain_advanced"
+    },
+    "strength": {
+      "beginner": "strength_beginner",
+      "intermediate": "strength_intermediate",
+      "advanced": "strength_advanced"
+    },
+    "general_fitness": {
+      "beginner": "general_fitness_beginner",
+      "intermediate": "general_fitness_intermediate",
+      "advanced": "general_fitness_advanced"
+    }
+  }
+}

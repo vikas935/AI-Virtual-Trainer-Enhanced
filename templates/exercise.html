@@ -1,0 +1,310 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Exercise Detection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        #video-container {
+            position: relative;
+            width: 640px;
+            height: 480px;
+            margin: 0 auto;
+            border: 3px solid #007bff;
+            border-radius: 10px;
+            background: #000;
+        }
+        #video {
+            width: 100%;
+            height: 100%;
+        }
+        #camera-status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .status-waiting { background: #ffc107; color: #000; }
+        .status-active { background: #28a745; color: #fff; }
+        .status-error { background: #dc3545; color: #fff; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">🤖 AI Personal Trainer</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link active" href="/exercise">Exercise</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Live Exercise Detection</h1>
+        
+        <div class="alert alert-warning">
+            <h5><i class="fas fa-exclamation-triangle"></i> Camera Setup Instructions:</h5>
+            <ol class="mb-0">
+                <li>Make sure your camera is connected and not in use by other applications</li>
+                <li>Click "Allow" when browser asks for camera permission</li>
+                <li>Use Chrome or Firefox for best compatibility</li>
+                <li>Ensure good lighting in the room</li>
+            </ol>
+        </div>
+        
+        <div id="camera-status" class="status-waiting text-center">
+            <i class="fas fa-camera"></i> Camera: Waiting for permission...
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">Camera Feed</h4>
+                    </div>
+                    <div class="card-body text-center">
+                        <div id="video-container">
+                            <video id="video" autoplay playsinline></video>
+                            <div id="no-camera" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; text-align: center;">
+                                <i class="fas fa-video-slash fa-3x mb-3"></i>
+                                <h4>Camera Not Available</h4>
+                                <p>Please allow camera access</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-3">
+                            <select id="exercise-select" class="form-select" style="width: auto; display: inline-block;">
+                                <option value="squat">Squats</option>
+                                <option value="pushup">Push-ups</option>
+                                <option value="lunge">Lunges</option>
+                            </select>
+                            
+                            <button id="start-btn" class="btn btn-success">
+                                <i class="fas fa-play"></i> Start Camera
+                            </button>
+                            <button id="stop-btn" class="btn btn-danger" disabled>
+                                <i class="fas fa-stop"></i> Stop Camera
+                            </button>
+                            <button id="test-btn" class="btn btn-info">
+                                <i class="fas fa-video"></i> Test Camera
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="card bg-dark text-white">
+                    <div class="card-body">
+                        <h4 class="text-center">Real-time Stats</h4>
+                        <div class="text-center mt-4">
+                            <h6>Reps Completed:</h6>
+                            <h1 id="reps-counter" class="display-4">0</h1>
+                            
+                            <h6 class="mt-4">Form Accuracy:</h6>
+                            <h1 id="accuracy">0%</h1>
+                            
+                            <h6 class="mt-4">Calories Burned:</h6>
+                            <h1 id="calories">0</h1>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card mt-3">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">Troubleshooting</h5>
+                    </div>
+                    <div class="card-body">
+                        <h6>If camera doesn't start:</h6>
+                        <ul class="small">
+                            <li>Refresh the page and try again</li>
+                            <li>Check browser settings → Site permissions → Camera</li>
+                            <li>Close other apps using camera (Zoom, Teams, etc.)</li>
+                            <li>Try incognito/private mode</li>
+                        </ul>
+                        
+                        <h6>Supported Browsers:</h6>
+                        <ul class="small">
+                            <li>✅ Chrome (recommended)</li>
+                            <li>✅ Firefox</li>
+                            <li>❌ Safari (may have issues)</li>
+                            <li>❌ Edge (older versions)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="mt-5 py-3 bg-dark text-white text-center">
+        <div class="container">
+            <p>AI Virtual Personal Trainer © 2024</p>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.getElementById('video');
+            const startBtn = document.getElementById('start-btn');
+            const stopBtn = document.getElementById('stop-btn');
+            const testBtn = document.getElementById('test-btn');
+            const statusDiv = document.getElementById('camera-status');
+            const noCameraDiv = document.getElementById('no-camera');
+            let stream = null;
+            
+            // Check camera availability
+            async function checkCamera() {
+                try {
+                    const devices = await navigator.mediaDevices.enumerateDevices();
+                    const videoDevices = devices.filter(device => device.kind === 'videoinput');
+                    
+                    if (videoDevices.length === 0) {
+                        statusDiv.className = 'status-error text-center';
+                        statusDiv.innerHTML = '<i class="fas fa-exclamation-circle"></i> No camera found on this device';
+                        return false;
+                    }
+                    
+                    statusDiv.className = 'status-waiting text-center';
+                    statusDiv.innerHTML = <i class="fas fa-camera"></i> Camera detected:  available;
+                    return true;
+                } catch (err) {
+                    statusDiv.className = 'status-error text-center';
+                    statusDiv.innerHTML = '<i class="fas fa-exclamation-circle"></i> Cannot access device list';
+                    console.error('Device enumeration error:', err);
+                    return false;
+                }
+            }
+            
+            // Start camera
+            async function startCamera() {
+                try {
+                    // Request camera with specific constraints
+                    stream = await navigator.mediaDevices.getUserMedia({ 
+                        video: { 
+                            width: { ideal: 640 },
+                            height: { ideal: 480 },
+                            facingMode: 'user' // Use front camera
+                        },
+                        audio: false
+                    });
+                    
+                    video.srcObject = stream;
+                    video.style.display = 'block';
+                    noCameraDiv.style.display = 'none';
+                    
+                    startBtn.disabled = true;
+                    stopBtn.disabled = false;
+                    
+                    statusDiv.className = 'status-active text-center';
+                    statusDiv.innerHTML = '<i class="fas fa-check-circle"></i> Camera active - Start exercising!';
+                    
+                    console.log('Camera started successfully');
+                    return true;
+                    
+                } catch (err) {
+                    let errorMsg = 'Camera error: ';
+                    
+                    if (err.name === 'NotFoundError' || err.name === 'DevicesNotFoundError') {
+                        errorMsg += 'No camera found';
+                    } else if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
+                        errorMsg += 'Permission denied. Please allow camera access.';
+                    } else if (err.name === 'NotReadableError' || err.name === 'TrackStartError') {
+                        errorMsg += 'Camera is in use by another application';
+                    } else {
+                        errorMsg += err.message;
+                    }
+                    
+                    statusDiv.className = 'status-error text-center';
+                    statusDiv.innerHTML = <i class="fas fa-exclamation-circle"></i> ;
+                    
+                    video.style.display = 'none';
+                    noCameraDiv.style.display = 'block';
+                    
+                    console.error('Camera error:', err);
+                    alert(errorMsg);
+                    return false;
+                }
+            }
+            
+            // Stop camera
+            function stopCamera() {
+                if (stream) {
+                    stream.getTracks().forEach(track => {
+                        track.stop();
+                    });
+                    stream = null;
+                }
+                
+                video.srcObject = null;
+                video.style.display = 'none';
+                noCameraDiv.style.display = 'block';
+                
+                startBtn.disabled = false;
+                stopBtn.disabled = true;
+                
+                statusDiv.className = 'status-waiting text-center';
+                statusDiv.innerHTML = '<i class="fas fa-camera"></i> Camera stopped';
+            }
+            
+            // Test camera with console feedback
+            async function testCamera() {
+                console.log('=== Camera Test Started ===');
+                console.log('1. Checking camera availability...');
+                
+                const hasCamera = await checkCamera();
+                if (!hasCamera) {
+                    console.error('❌ No camera available');
+                    return;
+                }
+                
+                console.log('✅ Camera detected');
+                console.log('2. Requesting camera permissions...');
+                
+                const started = await startCamera();
+                if (started) {
+                    console.log('✅ Camera started successfully');
+                    console.log('3. Testing video stream...');
+                    
+                    // Check if video is actually playing
+                    setTimeout(() => {
+                        if (video.readyState >= 2) { // HAVE_CURRENT_DATA or more
+                            console.log('✅ Video stream is active');
+                            console.log(   Video dimensions: x);
+                        } else {
+                            console.warn('⚠️ Video stream may not be active');
+                        }
+                        console.log('=== Camera Test Complete ===');
+                    }, 1000);
+                } else {
+                    console.error('❌ Failed to start camera');
+                }
+            }
+            
+            // Event listeners
+            startBtn.addEventListener('click', startCamera);
+            stopBtn.addEventListener('click', stopCamera);
+            testBtn.addEventListener('click', testCamera);
+            
+            // Initialize
+            checkCamera();
+            
+            // Auto-start camera on page load (optional)
+            // setTimeout(startCamera, 1000);
+            
+            // Handle page visibility changes
+            document.addEventListener('visibilitychange', function() {
+                if (document.hidden && stream) {
+                    console.log('Page hidden, pausing camera...');
+                    stream.getTracks().forEach(track => track.enabled = false);
+                } else if (stream) {
+                    console.log('Page visible, resuming camera...');
+                    stream.getTracks().forEach(track => track.enabled = true);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

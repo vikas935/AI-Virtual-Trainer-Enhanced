@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Camera Test</title>
+</head>
+<body>
+    <h1>Camera Test Page</h1>
+    <video id="video" width="640" height="480" autoplay></video>
+    <button onclick="startCamera()">Start Camera</button>
+    
+    <script>
+        async function startCamera() {
+            try {
+                const stream = await navigator.mediaDevices.getUserMedia({ 
+                    video: { width: 640, height: 480 } 
+                });
+                document.getElementById('video').srcObject = stream;
+                alert('Camera working!');
+            } catch (err) {
+                alert('Camera error: ' + err.message);
+                console.error('Camera error:', err);
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,532 @@
+{
+  "muscle_groups": {
+    "upper_body": {
+      "chest": {
+        "name": "Pectoralis Major",
+        "common_name": "Chest",
+        "primary_function": "Arm adduction and flexion",
+        "exercises": ["pushup", "bench_press", "chest_fly", "dips"],
+        "description": "The chest muscles are responsible for pushing movements and contribute to upper body strength and posture.",
+        "anatomy_location": "Anterior thoracic region",
+        "activation_tips": [
+          "Focus on squeezing chest at peak contraction",
+          "Keep shoulders back and down",
+          "Maintain full range of motion",
+          "Control both concentric and eccentric phases"
+        ],
+        "stretches": [
+          "doorway_chest_stretch",
+          "wall_chest_stretch",
+          "corner_stretch"
+        ],
+        "common_injuries": [
+          "pectoral_strain",
+          "shoulder_impingement",
+          "costochondritis"
+        ]
+      },
+      "back": {
+        "name": "Latissimus Dorsi",
+        "common_name": "Back/Lats",
+        "primary_function": "Arm extension and adduction",
+        "exercises": ["pullup", "lat_pulldown", "bent_over_row", "deadlift"],
+        "description": "The back muscles are crucial for pulling movements, posture maintenance, and overall upper body strength.",
+        "anatomy_location": "Posterior thoracic and lumbar region",
+        "activation_tips": [
+          "Initiate movement from scapular retraction",
+          "Focus on pulling elbows down and back",
+          "Maintain neutral spine",
+          "Squeeze shoulder blades together at peak contraction"
+        ],
+        "stretches": [
+          "cat_cow_stretch",
+          "childs_pose",
+          "doorway_lat_stretch"
+        ],
+        "common_injuries": [
+          "lat_strain",
+          "lower_back_strain",
+          "rotator_cuff_injury"
+        ]
+      },
+      "shoulders": {
+        "name": "Deltoids",
+        "common_name": "Shoulders",
+        "primary_function": "Arm abduction and rotation",
+        "exercises": ["shoulder_press", "lateral_raise", "front_raise", "face_pulls"],
+        "description": "The shoulder muscles provide mobility and stability to the shoulder joint and are involved in most upper body movements.",
+        "anatomy_location": "Shoulder region",
+        "subdivisions": {
+          "anterior": "Front delts - involved in pushing movements",
+          "medial": "Side delts - responsible for arm abduction",
+          "posterior": "Rear delts - involved in pulling movements"
+        },
+        "activation_tips": [
+          "Keep shoulders depressed during movement",
+          "Avoid excessive weight that compromises form",
+          "Focus on controlled movements",
+          "Engage core for stability"
+        ],
+        "stretches": [
+          "cross_body_shoulder_stretch",
+          "behind_back_stretch",
+          "arm_across_chest_stretch"
+        ],
+        "common_injuries": [
+          "shoulder_impingement",
+          "rotator_cuff_tear",
+          "deltoid_strain"
+        ]
+      },
+      "biceps": {
+        "name": "Biceps Brachii",
+        "common_name": "Biceps",
+        "primary_function": "Elbow flexion and forearm supination",
+        "exercises": ["bicep_curl", "hammer_curl", "chinup", "preacher_curl"],
+        "description": "The biceps are responsible for elbow flexion and contribute to pulling strength and arm aesthetics.",
+        "anatomy_location": "Anterior upper arm",
+        "anatomy_components": {
+          "long_head": "Outer portion",
+          "short_head": "Inner portion",
+          "brachialis": "Underlying muscle"
+        },
+        "activation_tips": [
+          "Keep elbows stationary",
+          "Focus on full range of motion",
+          "Supinate (rotate) wrist at top of movement",
+          "Control the lowering phase"
+        ],
+        "stretches": [
+          "biceps_wall_stretch",
+          "doorway_biceps_stretch",
+          "overhead_biceps_stretch"
+        ],
+        "common_injuries": [
+          "bicep_tendonitis",
+          "bicep_strain",
+          "distal_bicep_tear"
+        ]
+      },
+      "triceps": {
+        "name": "Triceps Brachii",
+        "common_name": "Triceps",
+        "primary_function": "Elbow extension",
+        "exercises": ["tricep_pushdown", "close_grip_pushup", "overhead_tricep_extension", "dips"],
+        "description": "The triceps make up two-thirds of the upper arm mass and are crucial for pushing movements and arm extension.",
+        "anatomy_location": "Posterior upper arm",
+        "anatomy_components": {
+          "long_head": "Largest portion, contributes to shoulder extension",
+          "lateral_head": "Most visible, gives horseshoe shape",
+          "medial_head": "Deepest, most active in all movements"
+        },
+        "activation_tips": [
+          "Keep elbows close to body",
+          "Focus on full extension",
+          "Control negative portion",
+          "Avoid shoulder involvement"
+        ],
+        "stretches": [
+          "overhead_tricep_stretch",
+          "behind_back_tricep_stretch"
+        ],
+        "common_injuries": [
+          "tricep_tendonitis",
+          "tricep_strain",
+          "elbow_pain"
+        ]
+      },
+      "forearms": {
+        "name": "Forearm Flexors and Extensors",
+        "common_name": "Forearms",
+        "primary_function": "Wrist flexion/extension and grip",
+        "exercises": ["wrist_curl", "reverse_wrist_curl", "farmers_walk", "plate_pinch"],
+        "description": "Forearm muscles control wrist and finger movements and contribute significantly to grip strength.",
+        "anatomy_location": "Lower arm",
+        "activation_tips": [
+          "Focus on full range of motion",
+          "Isolate wrist movement from elbow",
+          "Control both flexion and extension",
+          "Train grip separately"
+        ],
+        "stretches": [
+          "wrist_flexor_stretch",
+          "wrist_extensor_stretch",
+          "finger_stretch"
+        ],
+        "common_injuries": [
+          "forearm_strain",
+          "wrist_tendonitis",
+          "carpal_tunnel_syndrome"
+        ]
+      }
+    },
+    "core": {
+      "rectus_abdominis": {
+        "name": "Rectus Abdominis",
+        "common_name": "Abs/Six-pack",
+        "primary_function": "Trunk flexion and stability",
+        "exercises": ["crunch", "leg_raise", "plank", "situp"],
+        "description": "The most visible abdominal muscle, responsible for trunk flexion and core stability.",
+        "anatomy_location": "Anterior abdomen",
+        "activation_tips": [
+          "Engage by pulling belly button toward spine",
+          "Focus on quality over quantity",
+          "Control breathing (exhale during contraction)",
+          "Avoid neck strain"
+        ],
+        "stretches": [
+          "cobra_pose",
+          "upward_facing_dog",
+          "camel_pose"
+        ],
+        "common_injuries": [
+          "abdominal_strain",
+          "hernia",
+          "diastasis_recti"
+        ]
+      },
+      "obliques": {
+        "name": "Internal and External Obliques",
+        "common_name": "Side Abs",
+        "primary_function": "Trunk rotation and lateral flexion",
+        "exercises": ["russian_twist", "side_plank", "woodchopper", "bicycle_crunch"],
+        "description": "The oblique muscles provide rotational stability and contribute to core strength and waist definition.",
+        "anatomy_location": "Lateral abdomen",
+        "activation_tips": [
+          "Focus on rotation from torso, not arms",
+          "Keep hips stable during rotation",
+          "Control both directions of movement",
+          "Engage core throughout"
+        ],
+        "stretches": [
+          "seated_twist",
+          "side_bend_stretch",
+          "kneeling_lateral_stretch"
+        ],
+        "common_injuries": [
+          "oblique_strain",
+          "rib_cage_pain",
+          "intercostal_muscle_strain"
+        ]
+      },
+      "transverse_abdominis": {
+        "name": "Transverse Abdominis",
+        "common_name": "Deep Abs",
+        "primary_function": "Core stabilization and compression",
+        "exercises": ["plank", "vacuum_exercise", "bird_dog", "dead_bug"],
+        "description": "The deepest abdominal muscle, acts as a natural weight belt and provides core stability.",
+        "anatomy_location": "Deepest layer of abdomen",
+        "activation_tips": [
+          "Engage by drawing belly button toward spine",
+          "Practice maintaining contraction during movement",
+          "Focus on stability over movement",
+          "Breathe while maintaining engagement"
+        ],
+        "stretches": [
+          "cat_cow_stretch",
+          "childs_pose"
+        ],
+        "common_injuries": [
+          "core_weakness",
+          "lower_back_pain",
+          "pelvic_instability"
+        ]
+      },
+      "erector_spinae": {
+        "name": "Erector Spinae",
+        "common_name": "Lower Back",
+        "primary_function": "Spinal extension and posture",
+        "exercises": ["back_extension", "superman", "good_morning", "deadlift"],
+        "description": "Muscles along the spine that maintain upright posture and enable back extension.",
+        "anatomy_location": "Along vertebral column",
+        "activation_tips": [
+          "Focus on extension without hyperextension",
+          "Engage glutes to support lower back",
+          "Control movement in both directions",
+          "Maintain neutral spine"
+        ],
+        "stretches": [
+          "knee_to_chest_stretch",
+          "cat_cow_stretch",
+          "childs_pose"
+        ],
+        "common_injuries": [
+          "lower_back_strain",
+          "herniated_disc",
+          "sciatica"
+        ]
+      }
+    },
+    "lower_body": {
+      "quadriceps": {
+        "name": "Quadriceps Femoris",
+        "common_name": "Quads",
+        "primary_function": "Knee extension and hip flexion",
+        "exercises": ["squat", "leg_extension", "lunge", "step_up"],
+        "description": "The large muscle group on the front of the thigh, crucial for walking, running, and jumping.",
+        "anatomy_location": "Anterior thigh",
+        "anatomy_components": {
+          "rectus_femoris": "Crosses both hip and knee joints",
+          "vastus_lateralis": "Largest, lateral portion",
+          "vastus_medialis": "Medial, teardrop shape",
+          "vastus_intermedius": "Deepest portion"
+        },
+        "activation_tips": [
+          "Push through heels or mid-foot",
+          "Keep knees tracking over toes",
+          "Control descent and ascent",
+          "Squeeze quads at top of movement"
+        ],
+        "stretches": [
+          "standing_quad_stretch",
+          "lying_quad_stretch",
+          "kneeling_hip_flexor_stretch"
+        ],
+        "common_injuries": [
+          "quad_strain",
+          "patellar_tendonitis",
+          "knee_pain"
+        ]
+      },
+      "hamstrings": {
+        "name": "Hamstrings",
+        "common_name": "Hamstrings",
+        "primary_function": "Knee flexion and hip extension",
+        "exercises": ["deadlift", "leg_curl", "glute_bridge", "good_morning"],
+        "description": "Muscles on the back of the thigh, important for running, jumping, and hip extension.",
+        "anatomy_location": "Posterior thigh",
+        "anatomy_components": {
+          "biceps_femoris": "Lateral, two heads",
+          "semitendinosus": "Medial, long tendon",
+          "semimembranosus": "Medial, deep"
+        },
+        "activation_tips": [
+          "Focus on hip hinge movement",
+          "Maintain slight knee bend",
+          "Feel stretch in hamstrings",
+          "Control both phases of movement"
+        ],
+        "stretches": [
+          "seated_hamstring_stretch",
+          "standing_hamstring_stretch",
+          "lying_hamstring_stretch"
+        ],
+        "common_injuries": [
+          "hamstring_strain",
+          "pulled_hamstring",
+          "hamstring_tendonitis"
+        ]
+      },
+      "glutes": {
+        "name": "Gluteus Maximus, Medius, Minimus",
+        "common_name": "Glutes",
+        "primary_function": "Hip extension, abduction, and rotation",
+        "exercises": ["squat", "hip_thrust", "glute_bridge", "lunge", "deadlift"],
+        "description": "The largest and strongest muscle group in the body, crucial for posture, power, and hip stability.",
+        "anatomy_location": "Buttocks region",
+        "anatomy_components": {
+          "gluteus_maximus": "Largest, primary hip extensor",
+          "gluteus_medius": "Lateral hip stabilizer",
+          "gluteus_minimus": "Deepest, assists medius"
+        },
+        "activation_tips": [
+          "Focus on mind-muscle connection",
+          "Squeeze glutes at top of movement",
+          "Maintain proper hip hinge",
+          "Control descent to maximize activation"
+        ],
+        "stretches": [
+          "pigeon_pose",
+          "figure_four_stretch",
+          "seated_glute_stretch"
+        ],
+        "common_injuries": [
+          "glute_strain",
+          "piriformis_syndrome",
+          "sciatica"
+        ]
+      },
+      "calves": {
+        "name": "Gastrocnemius and Soleus",
+        "common_name": "Calves",
+        "primary_function": "Ankle plantarflexion",
+        "exercises": ["calf_raise", "jump_rope", "box_jumps", "sprinting"],
+        "description": "Muscles on the back of the lower leg, important for walking, running, and jumping.",
+        "anatomy_location": "Posterior lower leg",
+        "anatomy_components": {
+          "gastrocnemius": "Superficial, two heads",
+          "soleus": "Deep, flat muscle"
+        },
+        "activation_tips": [
+          "Focus on full range of motion",
+          "Pause at top contraction",
+          "Control descent",
+          "Vary foot positions"
+        ],
+        "stretches": [
+          "standing_calf_stretch",
+          "wall_calf_stretch",
+          "step_calf_stretch"
+        ],
+        "common_injuries": [
+          "calf_strain",
+          "achilles_tendonitis",
+          "shin_splints"
+        ]
+      },
+      "adductors": {
+        "name": "Adductor Group",
+        "common_name": "Inner Thigh",
+        "primary_function": "Hip adduction",
+        "exercises": ["side_lunge", "sumo_squat", "cable_hip_adduction", "plie_squat"],
+        "description": "Muscles of the inner thigh that stabilize the hip and enable leg adduction.",
+        "anatomy_location": "Medial thigh",
+        "activation_tips": [
+          "Focus on controlled movement",
+          "Feel stretch in inner thigh",
+          "Keep core engaged",
+          "Avoid ballistic movements"
+        ],
+        "stretches": [
+          "butterfly_stretch",
+          "side_lunge_stretch",
+          "frog_stretch"
+        ],
+        "common_injuries": [
+          "groin_strain",
+          "adductor_tendonitis",
+          "hip_flexor_strain"
+        ]
+      }
+    }
+  },
+  "muscle_function_groups": {
+    "push_muscles": ["chest", "shoulders", "triceps"],
+    "pull_muscles": ["back", "biceps", "forearms"],
+    "leg_muscles": ["quadriceps", "hamstrings", "glutes", "calves", "adductors"],
+    "core_muscles": ["rectus_abdominis", "obliques", "transverse_abdominis", "erector_spinae"],
+    "stabilizers": ["shoulders", "core", "glutes", "forearms"]
+  },
+  "exercise_to_muscle_mapping": {
+    "bicep_curl": {
+      "primary": ["biceps"],
+      "secondary": ["forearms"],
+      "stabilizers": ["shoulders", "core"]
+    },
+    "squat": {
+      "primary": ["quadriceps", "glutes"],
+      "secondary": ["hamstrings", "calves"],
+      "stabilizers": ["core", "erector_spinae", "adductors"]
+    },
+    "pushup": {
+      "primary": ["chest", "triceps"],
+      "secondary": ["shoulders"],
+      "stabilizers": ["core", "glutes"]
+    },
+    "pullup": {
+      "primary": ["back"],
+      "secondary": ["biceps"],
+      "stabilizers": ["forearms", "core", "shoulders"]
+    },
+    "lunge": {
+      "primary": ["quadriceps", "glutes"],
+      "secondary": ["hamstrings", "calves"],
+      "stabilizers": ["core", "adductors"]
+    },
+    "plank": {
+      "primary": ["core"],
+      "secondary": ["shoulders", "glutes"],
+      "stabilizers": ["legs", "back"]
+    },
+    "shoulder_press": {
+      "primary": ["shoulders"],
+      "secondary": ["triceps"],
+      "stabilizers": ["core", "upper_back"]
+    },
+    "deadlift": {
+      "primary": ["hamstrings", "glutes", "back"],
+      "secondary": ["quadriceps", "forearms"],
+      "stabilizers": ["core", "calves"]
+    },
+    "crunch": {
+      "primary": ["rectus_abdominis"],
+      "secondary": ["obliques"],
+      "stabilizers": ["hip_flexors"]
+    },
+    "leg_raise": {
+      "primary": ["rectus_abdominis"],
+      "secondary": ["hip_flexors"],
+      "stabilizers": ["obliques", "lower_back"]
+    },
+    "russian_twist": {
+      "primary": ["obliques"],
+      "secondary": ["rectus_abdominis"],
+      "stabilizers": ["hip_flexors", "back"]
+    },
+    "jumping_jacks": {
+      "primary": ["cardiovascular"],
+      "secondary": ["shoulders", "legs"],
+      "stabilizers": ["core"]
+    },
+    "high_knees": {
+      "primary": ["cardiovascular", "hip_flexors"],
+      "secondary": ["quadriceps", "calves"],
+      "stabilizers": ["core", "shoulders"]
+    },
+    "mountain_climbers": {
+      "primary": ["cardiovascular", "core"],
+      "secondary": ["shoulders", "legs"],
+      "stabilizers": ["arms", "back"]
+    }
+  },
+  "muscle_recovery_times": {
+    "small_muscles": {
+      "muscles": ["biceps", "triceps", "calves", "forearms"],
+      "recovery_hours": 48,
+      "training_frequency": "2-3 times per week"
+    },
+    "medium_muscles": {
+      "muscles": ["chest", "shoulders", "back", "hamstrings", "quadriceps"],
+      "recovery_hours": 72,
+      "training_frequency": "1-2 times per week"
+    },
+    "large_muscles": {
+      "muscles": ["glutes", "back", "legs"],
+      "recovery_hours": 96,
+      "training_frequency": "1-2 times per week"
+    },
+    "core_muscles": {
+      "muscles": ["rectus_abdominis", "obliques", "transverse_abdominis", "erector_spinae"],
+      "recovery_hours": 24,
+      "training_frequency": "3-5 times per week"
+    }
+  },
+  "muscle_activation_exercises": {
+    "glute_activation": ["glute_bridge", "clamshell", "fire_hydrant", "donkey_kick"],
+    "core_activation": ["bird_dog", "dead_bug", "plank", "pelvic_tilt"],
+    "shoulder_activation": ["band_pull_aparts", "scapular_pushup", "wall_angel", "face_pull"],
+    "hip_activation": ["leg_swings", "hip_circles", "lunge_with_twist", "cossack_squat"]
+  },
+  "muscle_imbalance_corrections": {
+    "rounded_shoulders": {
+      "tight_muscles": ["chest", "anterior_deltoids"],
+      "weak_muscles": ["upper_back", "rear_deltoids"],
+      "exercises": ["face_pulls", "band_pull_aparts", "scapular_retractions", "wall_angel"]
+    },
+    "anterior_pelvic_tilt": {
+      "tight_muscles": ["hip_flexors", "lower_back"],
+      "weak_muscles": ["glutes", "hamstrings", "abdominals"],
+      "exercises": ["glute_bridge", "deadbug", "plank", "hip_flexor_stretch"]
+    },
+    "knee_valgus": {
+      "tight_muscles": ["adductors"],
+      "weak_muscles": ["glutes", "vastus_medialis"],
+      "exercises": ["clamshell", "glute_bridge", "banded_squat", "monster_walk"]
+    },
+    "winged_scapula": {
+      "tight_muscles": ["pectoralis_minor"],
+      "weak_muscles": ["serratus_anterior", "lower_trapezius"],
+      "exercises": ["scapular_pushup", "wall_slide", "serratus_punch", "prone_Y_raise"]
+    }
+  }
+}
